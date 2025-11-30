@@ -1,6 +1,6 @@
 #!/bin/sh
 
-NAME=MaximizeToEmptyWorkspace-extension@kovari.cc
+NAME=MaximizeWindowIntoNewWorkspace
 cd $NAME
 zip -r $NAME.zip *
 mv $NAME.zip ../..

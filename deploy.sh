@@ -1,5 +1,6 @@
 #!/bin/sh
 
-NAME=MaximizeToEmptyWorkspace-extension@kovari.cc
-rm -rf ~/.local/share/gnome-shell/extensions/$NAME
-cp -r $NAME ~/.local/share/gnome-shell/extensions/.
+NAME=MaximizeWindowIntoNewWorkspace
+UUID=MaximizeWindowIntoNewWorkspace@kyleross.com
+rm -rf ~/.local/share/gnome-shell/extensions/$UUID
+cp -r $NAME ~/.local/share/gnome-shell/extensions/$UUID
